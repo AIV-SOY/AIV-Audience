@@ -51,9 +51,13 @@ public final class AudienceDrafts {
             this.need = required(need);
             this.contribution = required(contribution);
             this.body = required(body);
-            this.signature = "Conseil offert gratuitement par AIV Audience / " + company.name;
+            this.signature = signatureFor(company);
             this.reportUrl = https(reportUrl);
         }
+    }
+
+    public static String signatureFor(Company company) {
+        return "Conseil offert gratuitement par AIV Audience / " + company.name;
     }
 
     private static String required(String value) {

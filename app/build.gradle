@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+android {
+    namespace 'soy.aiv.audience'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'soy.aiv.audience'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '0.1.0'
+    }
+    sourceSets.main.java.srcDir '../backend/src/main/java'
+    sourceSets.main.resources.srcDir '../backend/src/main/resources'
+}
